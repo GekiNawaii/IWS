@@ -5,7 +5,13 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
+
+// const element = <h1> hello mother fucker</h1>
+
 root.render(
+
+  // element
+
   <React.StrictMode>
     <App />
   </React.StrictMode>
