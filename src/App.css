@@ -1,0 +1,578 @@
+/* Main Container */
+.main-container {
+  margin-top: 16px;
+  margin-bottom: 32px;
+}
+
+/* Search Section */
+.search-paper {
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.search-container {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.search-container.mobile {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.search-input {
+  flex-grow: 1;
+}
+
+.search-button, .location-button {
+  height: 56px;
+  white-space: nowrap;
+}
+
+.search-container.mobile .search-button,
+.search-container.mobile .location-button {
+  height: auto;
+}
+
+.recent-searches {
+  margin-top: 8px;
+}
+
+.recent-search-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+/* Error and Loading */
+.error-alert {
+  margin-bottom: 24px;
+  background-color: rgba(253, 237, 237, 0.9);
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+}
+
+/* Location Title */
+.location-title {
+  margin-bottom: 24px;
+}
+
+.location-heading {
+  margin-bottom: 16px !important;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+  text-align: center !important;
+  width: 100%;
+}
+
+/* Tabs */
+.tabs-container {
+  width: 100%;
+  border-bottom: 1px solid;
+  border-color: divider;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 4px 4px 0 0;
+}
+
+.tabs-header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.weather-tabs {
+  min-height: 48px;
+}
+
+/* Tab Panels */
+.tab-panel {
+  transition: opacity 0.3s ease;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tab-panel-content {
+  padding: 24px 16px;
+}
+
+@media (min-width: 600px) {
+  .tab-panel-content {
+    padding: 24px;
+  }
+}
+
+/* Tab Loading */
+.tab-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 32px;
+}
+
+/* Weather Display Components (base styles) */
+.weather-card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tab-panel-content > * {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+/* Current Weather Specific */
+.current-weather-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .current-weather-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Forecast Specific */
+.forecast-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.forecast-days {
+  display: flex;
+  overflow-x: auto;
+  padding: 8px 0;
+  gap: 16px;
+}
+
+/* Historical Specific */
+.historical-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Footer */
+.footer {
+  background-color: #f5f5f5;
+  padding: 48px 0;
+  margin-top: auto;
+  text-align: center;
+}
+
+/* Dynamic background container */
+.app-container {
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  transition: background-image 0.5s ease-in-out;
+  position: relative;
+/* Add a base background color that shows during image loading */
+  background-color: #1e5799;
+}
+
+/* Make sure background images render at full quality */
+@media (min-width: 768px) {
+  .app-container {
+    background-size: cover;
+  }
+}
+
+/* Overlay to ensure content is readable on any background */
+.background-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+/* Content container positioning */
+.content-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Semi-transparent card styles */
+.search-card {
+  padding: 16px;
+  margin-bottom: 32px;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+@media (min-width: 600px) {
+  .search-card {
+    padding: 24px;
+  }
+}
+
+/* Search container flex layout */
+.search-container {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.search-container-mobile {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.search-button {
+  height: 56px;
+}
+
+.search-button-mobile {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* Make the search input take all available width */
+.search-container-mobile .MuiTextField-root {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+/* Make buttons equal width on mobile */
+.search-container-mobile .search-button,
+.search-container-mobile .location-button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* Error alert */
+.error-alert {
+  background-color: rgba(253, 237, 237, 0.9);
+}
+
+/* Location heading */
+.location-heading {
+  margin-bottom: 16px !important;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+  text-align: center !important;
+  width: 100%;
+}
+
+/* Tab navigation */
+.tabs-container {
+  border-bottom: 1px solid;
+  border-color: divider;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 4px 4px 0 0;
+}
+
+.content-paper {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 0 0 4px 4px;
+  text-align: center;
+}
+
+/* Footer */
+.app-footer {
+  padding: 48px;
+  margin-top: auto;
+  background-color: rgba(33, 33, 33, 0.8);
+  color: white;
+}
+
+/* Dark Mode Styles */
+.app-container.dark-mode {
+  background-color: #121212;
+}
+
+.dark-mode .background-overlay {
+  background-color: rgba(0, 0, 0, 0.65); /* Darker overlay for dark mode */
+}
+
+.dark-mode .search-card,
+.dark-mode .content-paper,
+.dark-mode .tabs-container {
+  background-color: rgba(42, 42, 42, 0.9);
+  color: #fff;
+}
+
+.dark-mode .location-heading {
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.dark-mode .app-footer {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.dark-mode .MuiTypography-root {
+  color: #ddd;
+}
+
+/* Adjust text for better readability in dark mode */
+.dark-mode .MuiTab-root,
+.dark-mode .MuiButton-root {
+  color: #fff;
+}
+
+/* Fix for dark mode button text contrast */
+.dark-mode .MuiButton-outlined {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.dark-mode .MuiButton-outlined:hover {
+  border-color: rgba(255, 255, 255, 0.8);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Improved button styles */
+.location-button {
+  min-width: 120px;
+}
+
+/* Sticky Header Styles */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  transition: background-color 0.3s ease;
+}
+
+.content-below-header {
+  padding-top: 16px;
+}
+
+/* Settings button pulse animation for discoverability */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.settings-button-new {
+  animation: pulse 1.5s infinite;
+}
+
+.settings-button-new:hover {
+  animation: none;
+}
+
+/* Weather details styling */
+.weather-details-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.weather-main-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.weather-extra-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 16px;
+  width: 100%;
+}
+
+.weather-info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 8px 16px;
+}
+
+/* Forecast day cards */
+.forecast-day-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.forecast-day-card {
+  text-align: center;
+  min-width: 150px;
+  flex: 1;
+  max-width: 250px;
+}
+
+/* Weather metrics layout */
+.weather-metrics-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 16px;
+  margin: 20px auto;
+  width: 100%;
+  max-width: 800px;
+}
+
+.weather-metric-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  min-width: 140px;
+  width: max-content;
+  flex: 1 1 0;
+  text-align: center;
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+.weather-metric-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Make sure all items have equal width on larger screens */
+@media (min-width: 600px) {
+  .weather-metric-item {
+    flex-basis: calc(20% - 16px);
+    max-width: calc(20% - 16px);
+  }
+}
+
+/* For smaller screens, allow 2-3 per row */
+@media (max-width: 599px) {
+  .weather-metric-item {
+    flex-basis: calc(33.333% - 16px);
+    max-width: calc(33.333% - 16px);
+  }
+}
+
+/* For very small screens, 2 per row */
+@media (max-width: 480px) {
+  .weather-metric-item {
+    flex-basis: calc(50% - 16px);
+    max-width: calc(50% - 16px);
+  }
+}
+
+/* 5-Day Forecast Styles */
+.forecast-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.forecast-days-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  overflow-x: auto;
+  gap: 16px;
+  padding: 8px 0;
+  margin: 0 auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+/* Custom scrollbar for the forecast container */
+.forecast-days-container::-webkit-scrollbar {
+  height: 6px;
+  background-color: rgba(0,0,0,0.05);
+}
+
+.forecast-days-container::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background-color: rgba(0,0,0,0.15);
+}
+
+.forecast-days-container::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(0,0,0,0.25);
+}
+
+.forecast-day-card {
+  min-width: 140px;
+  flex: 0 0 auto;
+  max-width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.forecast-day-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.forecast-metric {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  width: 100%;
+}
+
+/* Media queries for responsive layout */
+@media (max-width: 600px) {
+  .forecast-days-container {
+    justify-content: flex-start;
+    padding-bottom: 12px;
+  }
+  
+  .forecast-day-card {
+    min-width: 140px;
+  }
+}
+
+@media (min-width: 960px) {
+  .forecast-days-container {
+    flex-wrap: nowrap;
+    overflow-x: visible;
+  }
+  
+  .forecast-day-card {
+    flex: 1 1 0;
+  }
+}
