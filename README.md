@@ -1,12 +1,7 @@
-# React + Vite
+# IWS Midterm project (Weather App)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React-based project for learning how to utilize third-party APIs for services. Even though the project no longer under development, it can still be used as reference for future project if needed in some case.
 
-Currently, two official plugins are available:
+Built with ReactJS, Vite, chartJS and weather data from OpenWeatherMap
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+#Note: Self-taught reactjs, so be caution as there are parts that may not following coding conventions...
